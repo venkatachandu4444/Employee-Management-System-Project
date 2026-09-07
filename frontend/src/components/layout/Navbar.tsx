@@ -52,14 +52,14 @@ export function Navbar({ onToggleSidebar, onMobileSidebar }: NavbarProps) {
         {/* Left */}
         <button
           onClick={onToggleSidebar}
-          className="btn btn-ghost btn-sm hidden lg:flex"
+          className="btn btn-ghost btn-sm !hidden lg:!flex"
           aria-label="Toggle sidebar"
         >
           <Menu size={18} />
         </button>
         <button
           onClick={onMobileSidebar}
-          className="btn btn-ghost btn-sm lg:hidden"
+          className="btn btn-ghost btn-sm lg:!hidden"
           aria-label="Open sidebar"
         >
           <Menu size={18} />
@@ -79,7 +79,7 @@ export function Navbar({ onToggleSidebar, onMobileSidebar }: NavbarProps) {
             <Search size={15} className="flex-shrink-0" />
             <span className="hidden sm:inline">Search employees, departments...</span>
             <span className="sm:hidden">Search...</span>
-            <div className="ml-auto flex items-center gap-1 text-xs">
+            <div className="ml-auto hidden sm:flex items-center gap-1 text-xs">
               <kbd className="px-1.5 py-0.5 rounded text-xs" style={{ background: 'var(--bg-card)', border: '1px solid var(--border)' }}>
                 ⌘K
               </kbd>
