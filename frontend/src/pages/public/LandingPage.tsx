@@ -45,38 +45,37 @@ export default function LandingPage() {
           Experience a beautiful, intuitive, and blazing fast HRMS platform. Explore the interactive demo right now— <span className="inline-block bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-md font-bold">no sign up required</span>.
         </p>
         
-        <div className="flex flex-col sm:flex-row items-end justify-center gap-6 mt-8">
-          {/* Demo Button Container */}
-          <div className="flex flex-col items-center max-w-[320px]">
-            <p className="mb-4 text-base text-center leading-relaxed font-medium" style={{ color: 'var(--text-secondary)' }}>
-              Test drive the platform with realistic mock data. <br/>
-              <span className="inline-block mt-1 bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-md font-bold text-sm shadow-sm">
-                No sign-up required.
-              </span>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12 max-w-4xl mx-auto text-left">
+          {/* Demo Card */}
+          <div className="flex flex-col p-6 sm:p-8 bg-white rounded-2xl border-2 border-indigo-500 shadow-xl shadow-indigo-100 relative group hover:-translate-y-1 transition-all duration-300">
+            <div className="absolute -top-3 left-6 bg-indigo-500 text-white px-3 py-1 rounded-full text-xs font-bold tracking-wider uppercase shadow-sm">
+              Recommended
+            </div>
+            <h3 className="text-2xl font-bold text-slate-900 mb-2">Interactive Demo</h3>
+            <p className="text-slate-600 mb-8 flex-1 leading-relaxed">
+              Test drive the platform immediately with realistic mock data. No sign-up or credit card required.
             </p>
             <button 
               onClick={handleStartDemo}
-              className="btn btn-primary btn-lg text-lg px-8 py-4 w-full shadow-lg hover:shadow-xl transition-all h-[68px]"
+              className="btn btn-primary w-full h-14 text-base shadow-md group-hover:shadow-lg transition-all"
+              style={{ background: 'var(--brand)', color: 'white' }}
             >
-              Explore Interactive Demo <ArrowRight className="ml-2" size={20} />
+              Launch Demo <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={20} />
             </button>
           </div>
 
-          {/* OR Divider */}
-          <div className="flex items-center self-stretch sm:self-auto h-[68px]">
-            <span className="text-base font-bold uppercase text-gray-400 mx-2 tracking-widest">or</span>
-          </div>
-
-          {/* Production Button Container */}
-          <div className="flex flex-col items-center max-w-[320px]">
-            <p className="mb-4 text-base text-center leading-relaxed font-medium" style={{ color: 'var(--text-secondary)' }}>
-              Sign in to your live company workspace to manage real employee data.
+          {/* Production Card */}
+          <div className="flex flex-col p-6 sm:p-8 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+            <h3 className="text-2xl font-bold text-slate-900 mb-2">Live Workspace</h3>
+            <p className="text-slate-600 mb-8 flex-1 leading-relaxed">
+              Sign in to your production environment to manage real employee data and team operations.
             </p>
             <button 
               onClick={handleProductionLogin}
-              className="btn btn-primary btn-lg text-lg px-8 py-4 w-full shadow-lg hover:shadow-xl transition-all h-[68px]"
+              className="btn w-full h-14 text-base"
+              style={{ background: 'var(--bg-surface)', border: '1px solid var(--border)', color: 'var(--text-primary)' }}
             >
-              Production level application
+              Go to Login
             </button>
           </div>
         </div>
