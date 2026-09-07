@@ -114,7 +114,7 @@ export default function EmployeeListPage() {
   return (
     <div className="space-y-6 animate-fade-in">
       {/* Header */}
-      <div className="flex items-center justify-between">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex items-center gap-3">
           <h1 className="text-2xl font-semibold" style={{ color: 'var(--text-primary)' }}>Employees</h1>
           <span
@@ -124,7 +124,7 @@ export default function EmployeeListPage() {
             {totalElements} total
           </span>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {['ROLE_HR'].includes(user?.role || '') && (
             <>
               <input

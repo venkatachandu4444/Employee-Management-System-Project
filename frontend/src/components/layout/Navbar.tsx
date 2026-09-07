@@ -76,8 +76,9 @@ export function Navbar({ onToggleSidebar, onMobileSidebar }: NavbarProps) {
               color: 'var(--text-muted)',
             }}
           >
-            <Search size={15} />
-            <span>Search employees, departments...</span>
+            <Search size={15} className="flex-shrink-0" />
+            <span className="hidden sm:inline">Search employees, departments...</span>
+            <span className="sm:hidden">Search...</span>
             <div className="ml-auto flex items-center gap-1 text-xs">
               <kbd className="px-1.5 py-0.5 rounded text-xs" style={{ background: 'var(--bg-card)', border: '1px solid var(--border)' }}>
                 ⌘K

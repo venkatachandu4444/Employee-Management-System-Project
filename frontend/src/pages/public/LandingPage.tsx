@@ -41,8 +41,8 @@ export default function LandingPage() {
           The modern standard for<br/>
           <span style={{ color: 'var(--brand)' }}>HR Management</span>
         </h1>
-        <p className="text-xl md:text-2xl mb-10 max-w-3xl mx-auto" style={{ color: 'var(--text-secondary)' }}>
-          Experience a beautiful, intuitive, and blazing fast HRMS platform. Explore the interactive demo right now—<span className="bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-md font-bold">no sign up required</span>.
+        <p className="text-xl md:text-2xl mb-10 max-w-3xl mx-auto leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
+          Experience a beautiful, intuitive, and blazing fast HRMS platform. Explore the interactive demo right now— <span className="inline-block bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded-md font-bold">no sign up required</span>.
         </p>
         
         <div className="flex flex-col sm:flex-row items-end justify-center gap-6 mt-8">
